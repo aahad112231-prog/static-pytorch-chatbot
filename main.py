@@ -4,6 +4,12 @@ import random
 
 import nltk
 
+for _resource in ('punkt', 'punkt_tab', 'wordnet', 'omw-1.4'):
+    try:
+        nltk.download(_resource, quiet=True)
+    except Exception:
+        pass
+
 import numpy as np
 
 import torch
