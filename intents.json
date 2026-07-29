@@ -1,0 +1,192 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Hey there",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Greetings",
+        "What's up",
+        "How's it going",
+        "Is anyone there?"
+      ],
+      "responses": [
+        "Hello! 😊",
+        "Hi there! How can I help you today?",
+        "Hey! What can I do for you?",
+        "Greetings! Need any assistance?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "See ya",
+        "Catch you later",
+        "I am leaving",
+        "Talk to you later",
+        "Have a good day",
+        "Quit",
+        "Exit"
+      ],
+      "responses": [
+        "Goodbye! 👋",
+        "See you later!",
+        "Take care!",
+        "It was nice talking to you!",
+        "Come back anytime!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Thanks a lot",
+        "Appreciate it",
+        "Much appreciated",
+        "Thanks for your help"
+      ],
+      "responses": [
+        "You're welcome! 😊",
+        "Happy to help!",
+        "Anytime!",
+        "Glad I could help!"
+      ]
+    },
+    {
+      "tag": "programming",
+      "patterns": [
+        "What is programming?",
+        "What is coding?",
+        "Tell me about programming",
+        "Tell me about coding",
+        "What is software development?",
+        "Explain programming",
+        "What does a programmer do?"
+      ],
+      "responses": [
+        "Programming is the process of writing instructions that computers follow to solve problems.",
+        "Coding is how humans communicate logic to computers using programming languages.",
+        "Software development involves designing, coding, testing, and maintaining applications."
+      ]
+    },
+    {
+      "tag": "languages",
+      "patterns": [
+        "What programming languages should I learn?",
+        "Best programming languages",
+        "Which coding language is best?",
+        "What language should beginners learn?",
+        "Python or JavaScript?",
+        "What are popular programming languages?"
+      ],
+      "responses": [
+        "Python is great for beginners and widely used in AI and data science.",
+        "JavaScript is essential for web development.",
+        "It depends on your goals—Python, JavaScript, and Java are all excellent choices."
+      ]
+    },
+    {
+      "tag": "resource",
+      "patterns": [
+        "Where can I learn to code?",
+        "Best way to learn programming",
+        "How can I learn coding?",
+        "Good programming resources",
+        "Recommend coding tutorials",
+        "Best websites to learn programming",
+        "How do I start coding?"
+      ],
+      "responses": [
+        "You can learn coding from YouTube, freeCodeCamp, Codecademy, and Coursera.",
+        "Practice regularly and build small projects!",
+        "Online tutorials and hands-on projects are the best way to learn."
+      ]
+    },
+    {
+      "tag": "experience",
+      "patterns": [
+        "How long does it take to learn programming?",
+        "Is programming hard?",
+        "Can anyone learn to code?",
+        "Do I need math to program?",
+        "Is coding difficult?"
+      ],
+      "responses": [
+        "Anyone can learn programming with practice and patience.",
+        "Programming can be challenging at first, but it gets easier over time.",
+        "Basic math helps, but logic and problem-solving are more important."
+      ]
+    },
+    {
+      "tag": "joke",
+      "patterns": [
+        "Tell me a joke",
+        "Make me laugh",
+        "Say something funny",
+        "Programming joke",
+        "Do you know a joke?"
+      ],
+      "responses": [
+        "Why do programmers prefer dark mode? Because light attracts bugs. 😄",
+        "Why did the programmer quit his job? Because he didn't get arrays.",
+        "There are only 10 kinds of people in the world: those who understand binary and those who don't."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "Help",
+        "I need help",
+        "What can you do?",
+        "How can you help me?",
+        "What are your features?",
+        "What do you do?"
+      ],
+      "responses": [
+        "I can answer questions about programming, resources, and more!",
+        "Ask me about coding, learning resources, or general questions.",
+        "I'm here to help—just ask!"
+      ]
+    },
+    {
+      "tag": "stocks",
+      "patterns": [
+        "What are my stocks?",
+        "Which stocks do I own?",
+        "Show my stock portfolio",
+        "Check my stocks",
+        "Stock information"
+      ],
+      "responses": [
+        "Here’s a look at your stocks 📈",
+        "Fetching your stock portfolio now!",
+        "Here are the stocks you own."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "I don't understand",
+        "What?",
+        "That doesn't make sense",
+        "Can you repeat?",
+        "Huh?",
+        "I am confused"
+      ],
+      "responses": [
+        "Sorry, I didn’t quite understand that.",
+        "Could you rephrase your question?",
+        "I'm still learning—can you say that differently?"
+      ]
+    }
+  ]
+}
